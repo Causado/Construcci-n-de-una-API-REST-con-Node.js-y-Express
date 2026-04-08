@@ -1,7 +1,7 @@
 # Mi API REST de Usuarios
 ## Instalación
 ```
-git clone <url-del-repo>
+git clone <https://github.com/Causado/Construcci-n-de-una-API-REST-con-Node.js-y-Express.git>
 cd mi-api
 npm install
 ```
